@@ -3,14 +3,16 @@
   "compileOnSave": false,
   "compilerOptions": {
     "paths": {
+      "projects/*": [
+        "./projects/*"
+      ],
       "@tots/auth": [
-        "dist/tots/auth"
+        "./dist/tots/auth"
       ],
       "@tots/auth-layout": [
-        "dist/tots/auth-layout"
+        "./dist/tots/auth-layout"
       ]
     },
-    "baseUrl": "./",
     "outDir": "./dist/out-tsc",
     "forceConsistentCasingInFileNames": true,
     "strict": true,
@@ -20,7 +22,6 @@
     "noFallthroughCasesInSwitch": true,
     "sourceMap": true,
     "declaration": false,
-    "downlevelIteration": true,
     "experimentalDecorators": true,
     "moduleResolution": "bundler",
     "importHelpers": true,

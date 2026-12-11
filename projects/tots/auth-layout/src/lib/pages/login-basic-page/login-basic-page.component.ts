@@ -1,4 +1,4 @@
-import { Component, OnInit, signal } from '@angular/core';
+import { Component, OnInit, signal, ChangeDetectionStrategy } from '@angular/core';
 import { UntypedFormBuilder, UntypedFormGroup, Validators } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { StorageMap } from '@ngx-pwa/local-storage';
@@ -12,6 +12,7 @@ export const TOTS_AUTH_LAYOUT_KEY_STORAGE_EMAIL = 'tots.auth.layout.storage';
   selector: 'tots-login-basic-page',
   templateUrl: './login-basic-page.component.html',
   styleUrls: ['./login-basic-page.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class LoginBasicPageComponent implements OnInit {
